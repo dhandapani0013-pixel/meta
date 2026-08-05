@@ -30,7 +30,7 @@ def home():
             }
 
             .container{
-                width:350px;
+                width:400px;
                 margin:auto;
                 background:black;
                 padding:20px;
