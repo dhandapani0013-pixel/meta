@@ -32,7 +32,7 @@ def home():
             .container{
                 width:350px;
                 margin:auto;
-                background:white;
+                background:black;
                 padding:20px;
                 border-radius:10px;
                 box-shadow:0 0 10px lightgray;
