@@ -1,2 +1,4 @@
-Flask
+FFlask
 gunicorn
+pandas
+openpyxl
