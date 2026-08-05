@@ -1,6 +1,4 @@
 Flask
 gunicorn
-pandas
-openpyxl
 gspread
 google-auth
